@@ -1,0 +1,11 @@
+# Cloudflare Pages header rules.
+# "/*" matches every URL on the site, so these rules also apply automatically
+# to every app folder and file added in the future. No per-page setup needed.
+# X-Robots-Tag: noindex keeps the whole site out of search engines.
+/*
+  X-Robots-Tag: noindex
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
